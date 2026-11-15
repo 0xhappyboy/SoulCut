@@ -83,6 +83,37 @@
 
 ## 🖼️ 演示
 
+### 轨道块调色面板
+
+新增了轨道块级别的调色面板，以及配套的 LLM 控制管线。
+
+<img alt="Color Grading Panel" src="https://raw.githubusercontent.com/0xhappyboy/SoulCut/main/assets/demo/Color_Grading_Demo.gif" />
+
+### 轨道块音频混音器
+
+新增了轨道块级别的音频混音器，以及配套的 LLM 控制管线。
+支持通过 LLM 对音频数据进行控制和编辑。
+
+<img alt="Audio Mixer" src="https://raw.githubusercontent.com/0xhappyboy/SoulCut/main/assets/demo/Audio_Mixer_Demo.gif" />
+
+### 帧修剪 && 帧图像抠图
+
+为 NLE 引擎新增了帧修剪功能，并新增了帧图像抠图（背景移除）功能。
+
+<img alt="CoulCut Frame Image Cutout" src="https://raw.githubusercontent.com/0xhappyboy/SoulCut/main/assets/demo/Image_Cutout_Demo.gif" />
+
+### 移动端素材上传
+
+支持从移动设备上传素材。
+
+> 💡 **注意：** 移动设备与电脑必须处于同一网络。
+
+<img alt="Mobile Upload" src="https://raw.githubusercontent.com/0xhappyboy/SoulCut/main/assets/demo/Mobile_Upload_Demo.gif" />
+
+### 播放器画质设置
+
+<img alt="Mobile Upload" src="https://raw.githubusercontent.com/0xhappyboy/SoulCut/main/assets/demo/Player_Image_Quality_Settings_Demo.gif" />
+
 ### 录屏
 
 <table align="center" width="100%">
@@ -107,6 +138,10 @@
     </td>
   </tr>
 </table>
+
+### 新增音频录制
+
+<img alt="Mobile Upload" src="https://raw.githubusercontent.com/0xhappyboy/SoulCut/main/assets/demo/Audio_Recording_Demo.gif" />
 
 ### AI多媒体文件生成能力.
 
