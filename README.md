@@ -117,7 +117,7 @@ Upload assets from mobile devices.
 
 ### Upload Cover Image
 
-<img alt="SoulCut Mobile Upload" src="https://raw
+<img alt="SoulCut Mobile Upload" src="https://raw.githubusercontent.com/0xhappyboy/SoulCut/main/assets/demo/Upload_Cover_Image_Demo.gif" />
 
 ### Screen Recording
 

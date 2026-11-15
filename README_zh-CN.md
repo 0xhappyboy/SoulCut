@@ -114,6 +114,10 @@
 
 <img alt="Mobile Upload" src="https://raw.githubusercontent.com/0xhappyboy/SoulCut/main/assets/demo/Player_Image_Quality_Settings_Demo.gif" />
 
+#### 新增封面上传
+
+<img alt="SoulCut Mobile Upload" src="https://raw.githubusercontent.com/0xhappyboy/SoulCut/main/assets/demo/Upload_Cover_Image_Demo.gif" />
+
 ### 录屏
 
 <table align="center" width="100%">
